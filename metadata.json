@@ -1,0 +1,5 @@
+{
+  "name": "FashionGenie",
+  "description": "AI-powered fashion photography generator for affiliates. Create stunning model shots from product images and reference faces using Gemini 2.5.",
+  "requestFramePermissions": []
+}
